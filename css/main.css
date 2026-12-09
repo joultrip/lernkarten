@@ -1,0 +1,121 @@
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px;
+            background: #f2f4f7;
+            color: #263238;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        select,
+        button {
+            font-size: 16px;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid #bbb;
+        }
+
+        select {
+            width: 100%;
+            margin-bottom: 20px;
+            background: white;
+        }
+
+        .card {
+            min-height: 260px;
+            padding: 30px;
+            border-radius: 14px;
+            background: white;
+            box-shadow: 0 3px 12px #00000012;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .card-label {
+            color: #607d8b;
+            font-size: 13px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .card-text {
+            font-size: 23px;
+            line-height: 1.5;
+            white-space: pre-wrap;
+        }
+
+        .card-hint {
+            margin-top: 24px;
+            color: #78909c;
+            font-size: 13px;
+        }
+
+        .notes {
+            margin-top: 16px;
+            padding: 14px;
+            background: #eef3f6;
+            border-radius: 8px;
+            text-align: left;
+            white-space: pre-wrap;
+        }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .controls button {
+            flex: 1;
+            cursor: pointer;
+            background: white;
+        }
+
+        .controls button.primary {
+            background: #315d70;
+            color: white;
+            border-color: #315d70;
+        }
+
+        .counter {
+            text-align: center;
+            margin: 18px 0;
+            color: #607d8b;
+        }
+
+        .empty {
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 14px;
+            }
+
+            .card-text {
+                font-size: 20px;
+            }
+
+            .controls {
+                flex-wrap: wrap;
+            }
+        }

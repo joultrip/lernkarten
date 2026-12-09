@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Lernkarten"
+AuthUserFile /var/www/k17346-1/priv/lernkarten/.htpasswd
+Require valid-user
