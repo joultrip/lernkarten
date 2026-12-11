@@ -1,7 +1,8 @@
 <?php
 
-require_once dirname($_SERVER['DOCUMENT_ROOT'])
-    . '/priv/lernkarten/config.php';
+require_once 'C:/xampp/priv/config.php';
+
+//require_once dirname($_SERVER['DOCUMENT_ROOT']).'/priv/lernkarten/config.php';
 
 // Kategorien laden
 $categories = $pdo->query("
