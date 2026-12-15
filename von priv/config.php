@@ -1,9 +1,9 @@
 <?php
 
-define('DB_PATH', __DIR__ . '/lernkarten.sqlite');
+$dbPath = __DIR__ . '/lernkarten.sqlite';
 
 try {
-    $pdo = new PDO('sqlite:' . DB_PATH);
+    $pdo = new PDO('sqlite:' . $dbPath);
 
     $pdo->setAttribute(
         PDO::ATTR_ERRMODE,
