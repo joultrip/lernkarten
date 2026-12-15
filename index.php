@@ -1,6 +1,25 @@
 <?php
+/*
+define('BASE_PATH', __DIR__); //   C:\xampp\htdocs\lernkarten
+define('BASE_URL', '/lernkarten');  //   /lernkarten 
 
-require_once 'C:/xampp/priv/config.php';
+echo (BASE_PATH . '<br>');
+echo (BASE_URL);
+*/
+
+define('ENVIRONMENT', 'local');
+
+if (ENVIRONMENT === 'local') {
+    define('BASE_PATH', 'C:/xampp/htdocs/lernkarten');
+    define('BASE_URL', '/lernkarten');
+    define('PRIVATE_PATH', 'C:/xampp/priv');
+} else {
+    define('BASE_PATH', '/var/www/lernkarten');
+    define('BASE_URL', '/lernkarten');
+    define('PRIVATE_PATH', '/var/www/priv/lernkarten');
+}
+
+require_once PRIVATE_PATH . '/config.php';
 
 //require_once dirname($_SERVER['DOCUMENT_ROOT']).'/priv/lernkarten/config.php';
 
